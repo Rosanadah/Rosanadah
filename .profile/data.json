@@ -1,5 +1,5 @@
 {
- "key": "cfc2db00",
+ "key": "e2922481",
  "stars": 0,
  "contributions": 100,
  "repos": 1,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
